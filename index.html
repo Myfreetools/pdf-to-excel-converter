@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Free Online PDF to Excel Converter Without Email | Safe & Instant</title>
+    <meta name="title" content="Free Online PDF to Excel Converter Without Email | Safe & Instant">
+    <meta name="description" content="Convert PDF tables to Excel (.xlsx) online for free without email registration. 100% private client-side processing—your files never leave your device. Fast, safe, and accurate.">
+    <meta name="keywords" content="free pdf to excel converter online without email, convert pdf to xlsx no registration, safe pdf to excel converter, client side pdf conversion, pdf to excel converter free, extract tables from pdf">
+    <meta name="author" content="PDF2Excel Local Tools">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://yourdomain.github.io/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.github.io/">
+    <meta property="og:title" content="Free Online PDF to Excel Converter Without Email | Safe & Instant">
+    <meta property="og:description" content="Convert PDF tables to Excel (.xlsx) online for free without email registration. 100% private client-side processing—your files never leave your device.">
+    <meta property="og:image" content="https://yourdomain.github.io/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://yourdomain.github.io/">
+    <meta property="twitter:title" content="Free Online PDF to Excel Converter Without Email | Safe & Instant">
+    <meta property="twitter:description" content="Convert PDF tables to Excel (.xlsx) online for free without email registration. 100% private client-side processing—your files never leave your device.">
+    <meta property="twitter:image" content="https://yourdomain.github.io/og-image.png">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- PDF.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <!-- SheetJS (xlsx) CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Free Online PDF to Excel Converter Without Email",
+      "url": "https://yourdomain.github.io/",
+      "description": "Convert PDF documents to editable Excel files instantly without requiring email addresses or registration. Runs entirely in your browser for maximum privacy.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
+
+    <style>
+        .drag-active {
+            border-color: #22c55e !important;
+            background-color: rgba(34, 197, 94, 0.05) !important;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 min-h-screen flex flex-col font-sans transition-colors duration-200">
+
+    <!-- Header Section -->
+    <header class="w-full border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="p-2 bg-brand-500 text-white rounded-lg shadow-md">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 2 0 01-2-2V5a2 2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 2 0 01-2 2z"></path>
+                    </svg>
+                </div>
+                <span class="font-bold text-xl tracking-tight">PDF2Excel<span class="text-brand-600 dark:text-brand-500">Local</span></span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-xs bg-brand-100 dark:bg-brand-900/40 text-brand-700 dark:text-brand-400 font-semibold px-2.5 py-1 rounded-full border border-brand-200 dark:border-brand-800">
+                    100% Private (No Uploads)
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-8">
+
+        <!-- ADSTERRA AD PLACEHOLDER: LEADERBOARD 728x90 (TOP) -->
+        <div class="adsterra-ad-container my-4 flex justify-center items-center min-h-[90px] bg-slate-100 dark:bg-slate-800/50 border border-dashed border-slate-300 dark:border-slate-700 rounded-lg overflow-hidden">
+            <div id="adsterra-banner-top" class="text-xs text-slate-400 font-mono p-4 text-center">
+                <!-- Replace the placeholder below with your official Adsterra 728x90 script -->
+                <span>[ Adsterra Leaderboard Banner 728x90 Placeholder ]</span>
+            </div>
+        </div>
+
+        <!-- Tool Card -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-xl border border-slate-200 dark:border-slate-700/60 p-6 sm:p-10 mb-8">
+            <div class="text-center mb-8">
+                <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mb-3">
+                    Free Online PDF to Excel Converter
+                </h1>
+                <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
+                    Convert PDF tables into editable Excel (.xlsx) spreadsheets instantly. No email, no sign-up, and zero server file uploads.
+                </p>
+            </div>
+
+            <!-- Upload Area -->
+            <div id="drop-zone" class="border-2 border-dashed border-slate-300 dark:border-slate-600 rounded-xl p-8 sm:p-12 text-center hover:border-brand-500 dark:hover:border-brand-500 transition-all cursor-pointer bg-slate-50/50 dark:bg-slate-900/30">
+                <input type="file" id="file-input" accept=".pdf" class="hidden" />
+                <div class="flex flex-col items-center justify-center space-y-4">
+                    <div class="w-16 h-16 bg-brand-50 dark:bg-slate-700 text-brand-600 dark:text-brand-400 rounded-full flex items-center justify-center shadow-inner">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 0115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-lg font-semibold text-slate-700 dark:text-slate-200">
+                            Drag & Drop your PDF file here
+                        </p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                            or <span class="text-brand-600 dark:text-brand-400 font-medium underline">browse from your device</span>
+                        </p>
+                    </div>
+                    <span class="text-xs text-slate-400 dark:text-slate-500">Supports standard text-based PDF documents</span>
+                </div>
+            </div>
+
+            <!-- File Selected State -->
+            <div id="file-info" class="hidden mt-6 bg-slate-100 dark:bg-slate-700/50 rounded-xl p-4 flex items-center justify-between">
+                <div class="flex items-center space-x-3 overflow-hidden">
+                    <div class="p-2 bg-red-100 text-red-600 rounded-lg flex-shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V7.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 1H7a2 2 0 00-2 2v16a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <div class="truncate">
+                        <p id="file-name" class="font-medium text-slate-800 dark:text-slate-200 text-sm truncate">filename.pdf</p>
+                        <p id="file-size" class="text-xs text-slate-500 dark:text-slate-400">0 KB</p>
+                    </div>
+                </div>
+                <button id="remove-file-btn" class="text-slate-400 hover:text-red-500 p-1 transition-colors" title="Remove file">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Action Buttons & Progress -->
+            <div class="mt-6 flex flex-col items-center">
+                <button id="convert-btn" disabled class="w-full sm:w-auto px-8 py-3.5 bg-brand-600 hover:bg-brand-700 text-white font-semibold rounded-xl shadow-lg shadow-brand-500/25 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 flex items-center justify-center space-x-2">
+                    <span>Convert PDF to Excel</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                </button>
+
+                <!-- Processing Spinner & Progress -->
+                <div id="progress-container" class="hidden w-full mt-6 space-y-3">
+                    <div class="flex justify-between text-xs font-semibold text-slate-600 dark:text-slate-300">
+                        <span id="progress-status">Parsing PDF document...</span>
+                        <span id="progress-percent">0%</span>
+                    </div>
+                    <div class="w-full bg-slate-200 dark:bg-slate-700 h-2.5 rounded-full overflow-hidden">
+                        <div id="progress-bar" class="bg-brand-500 h-2.5 rounded-full w-0 transition-all duration-200"></div>
+                    </div>
+                </div>
+
+                <!-- Success Alert -->
+                <div id="success-alert" class="hidden w-full mt-6 bg-brand-50 dark:bg-brand-900/30 border border-brand-200 dark:border-brand-800 text-brand-800 dark:text-brand-300 rounded-xl p-4 text-center">
+                    <div class="flex items-center justify-center space-x-2 mb-2">
+                        <svg class="w-5 h-5 text-brand-600 dark:text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="font-bold">Conversion Complete!</span>
+                    </div>
+                    <p class="text-xs mb-3">Your Excel spreadsheet (.xlsx) has been automatically downloaded.</p>
+                    <button id="download-again-btn" class="text-xs bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg font-medium transition-colors">
+                        Download File Again
+                    </button>
+                </div>
+
+                <!-- Error Alert -->
+                <div id="error-alert" class="hidden w-full mt-6 bg-red-50 dark:bg-red-900/30 border border-red-200 dark:border-red-800 text-red-800 dark:text-red-300 rounded-xl p-4 text-xs text-center">
+                    <span id="error-message">Failed to process PDF file. Please ensure it is a valid text-based PDF document.</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADSTERRA AD PLACEHOLDER: BANNER 728x90 OR 300x250 (BOTTOM) -->
+        <div class="adsterra-ad-container my-8 flex justify-center items-center min-h-[90px] bg-slate-100 dark:bg-slate-800/50 border border-dashed border-slate-300 dark:border-slate-700 rounded-lg overflow-hidden">
+            <div id="adsterra-banner-bottom" class="text-xs text-slate-400 font-mono p-4 text-center">
+                <!-- Replace the placeholder below with your official Adsterra banner script -->
+                <span>[ Adsterra Banner 728x90 / 300x250 Placeholder ]</span>
+            </div>
+        </div>
+
+        <!-- SEO Article & FAQ Content Section -->
+        <article class="prose dark:prose-invert max-w-none bg-white dark:bg-slate-800 rounded-2xl p-6 sm:p-10 border border-slate-200 dark:border-slate-700/60 shadow-sm space-y-6">
+            
+            <header>
+                <h2 class="text-2xl font-bold text-slate-900 dark:text-white">
+                    How to Convert PDF to Excel Online Without Email or Registration
+                </h2>
+                <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed mt-2">
+                    Extracting tables, financial reports, bank statements, or numerical data from PDF files into Microsoft Excel spreadsheets used to require tedious manual typing or registering for complex paid software. With our <strong>free online PDF to Excel converter without email</strong>, you can transform your documents into fully editable <code>.xlsx</code> spreadsheets instantly directly in your browser.
+                </p>
+            </header>
+
+            <section class="space-y-3">
+                <h3 class="text-lg font-semibold text-slate-800 dark:text-slate-100">
+                    Step-by-Step Guide: Convert PDF to XLSX in Seconds
+                </h3>
+                <ol class="list-decimal pl-5 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+                    <li><strong>Upload Your PDF Document:</strong> Drag and drop your file into the secure drop zone above or click to select a file from your device.</li>
+                    <li><strong>Instant Parsing:</strong> Click the <strong>Convert PDF to Excel</strong> button. The browser client-side engine immediately reads text and positional alignments.</li>
+                    <li><strong>Download Spreadsheet:</strong> Once extraction finishes, your clean <code>.xlsx</code> file is generated and saved automatically to your device.</li>
+                </ol>
+            </section>
+
+            <section class="space-y-3">
+                <h3 class="text-lg font-semibold text-slate-800 dark:text-slate-100">
+                    Why Client-Side Conversion is 100% Safe for Privacy
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Most web-based converters upload your confidential financial records, invoices, or personal data to remote servers for background processing. This creates security risks and potential data breaches.
+                </p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Our <strong>safe PDF to Excel converter</strong> operates entirely on <em>client-side JavaScript technology</em>. By leveraging WebAssembly and PDF parsing directly within your local Web Browser, your document is processed on your machine and <strong>never uploaded to any server</strong>. This makes it 100% compliant with strict data privacy guidelines, GDPR, and confidential corporate policies.
+                </p>
+            </section>
+
+            <section class="space-y-4 pt-4 border-t border-slate-200 dark:border-slate-700">
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                    Frequently Asked Questions (FAQ)
+                </h3>
+
+                <div class="space-y-3 text-sm">
+                    <div class="border border-slate-200 dark:border-slate-700 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-800 dark:text-slate-200">Is this PDF to Excel tool really free without email registration?</h4>
+                        <p class="text-slate-600 dark:text-slate-400 mt-1">Yes, absolutely. You do not need to enter an email address, create an account, or sign up for a subscription. Access unlimited conversions for free.</p>
+                    </div>
+
+                    <div class="border border-slate-200 dark:border-slate-700 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-800 dark:text-slate-200">Are my uploaded PDF files saved on a cloud server?</h4>
+                        <p class="text-slate-600 dark:text-slate-400 mt-1">No. All file processing happens locally inside your browser using Mozilla's PDF.js library. Your files are never transmitted across the internet.</p>
+                    </div>
+
+                    <div class="border border-slate-200 dark:border-slate-700 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-800 dark:text-slate-200">What types of PDFs work best with this converter?</h4>
+                        <p class="text-slate-600 dark:text-slate-400 mt-1">This tool works best on digital, text-based PDF documents containing structured tables, invoices, budgets, and numerical lists. Scanned image PDFs without readable text layers require OCR engines.</p>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-6 text-center text-xs text-slate-500 dark:text-slate-400">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between space-y-2 sm:space-y-0">
+            <p>© 2026 PDF2Excel Local - Free Online PDF to Excel Converter Without Email.</p>
+            <p class="flex space-x-4">
+                <span>Privacy First</span>
+                <span>•</span>
+                <span>Client-Side Engine</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Pure Client-Side JavaScript Logic -->
+    <script>
+        // Configure PDF.js Worker path
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+        // DOM Element References
+        const dropZone = document.getElementById('drop-zone');
+        const fileInput = document.getElementById('file-input');
+        const fileInfo = document.getElementById('file-info');
+        const fileName = document.getElementById('file-name');
+        const fileSize = document.getElementById('file-size');
+        const removeFileBtn = document.getElementById('remove-file-btn');
+        const convertBtn = document.getElementById('convert-btn');
+        const progressContainer = document.getElementById('progress-container');
+        const progressBar = document.getElementById('progress-bar');
+        const progressStatus = document.getElementById('progress-status');
+        const progressPercent = document.getElementById('progress-percent');
+        const successAlert = document.getElementById('success-alert');
+        const errorAlert = document.getElementById('error-alert');
+        const errorMessage = document.getElementById('error-message');
+        const downloadAgainBtn = document.getElementById('download-again-btn');
+
+        let selectedFile = null;
+        let generatedWorkbook = null;
+        let generatedFilename = '';
+
+        // Event Listeners for File Selection
+        dropZone.addEventListener('click', () => fileInput.click());
+
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('drag-active');
+        });
+
+        ['dragleave', 'dragend'].forEach(type => {
+            dropZone.addEventListener(type, () => dropZone.classList.remove('drag-active'));
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('drag-active');
+            if (e.dataTransfer.files.length) {
+                handleFileSelect(e.dataTransfer.files[0]);
+            }
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length) {
+                handleFileSelect(e.target.files[0]);
+            }
+        });
+
+        removeFileBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            resetFileState();
+        });
+
+        downloadAgainBtn.addEventListener('click', () => {
+            if (generatedWorkbook && generatedFilename) {
+                XLSX.writeFile(generatedWorkbook, generatedFilename);
+            }
+        });
+
+        function handleFileSelect(file) {
+            if (file.type !== 'application/pdf' && !file.name.toLowerCase().endsWith('.pdf')) {
+                showError('Please select a valid PDF file (.pdf).');
+                return;
+            }
+
+            selectedFile = file;
+            fileName.textContent = file.name;
+            fileSize.textContent = formatBytes(file.size);
+
+            fileInfo.classList.remove('hidden');
+            convertBtn.disabled = false;
+            hideAlerts();
+        }
+
+        function resetFileState() {
+            selectedFile = null;
+            fileInput.value = '';
+            fileInfo.classList.add('hidden');
+            convertBtn.disabled = true;
+            hideAlerts();
+            progressContainer.classList.add('hidden');
+            progressBar.style.width = '0%';
+        }
+
+        function hideAlerts() {
+            successAlert.classList.add('hidden');
+            errorAlert.classList.add('hidden');
+        }
+
+        function showError(msg) {
+            errorMessage.textContent = msg;
+            errorAlert.classList.remove('hidden');
+        }
+
+        function formatBytes(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        // Conversion Trigger
+        convertBtn.addEventListener('click', async () => {
+            if (!selectedFile) return;
+
+            convertBtn.disabled = true;
+            hideAlerts();
+            progressContainer.classList.remove('hidden');
+            updateProgress(0, 'Reading PDF file...');
+
+            try {
+                const arrayBuffer = await selectedFile.arrayBuffer();
+                const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+                const numPages = pdf.numPages;
+
+                let allExtractedRows = [];
+
+                for (let pageNum = 1; pageNum <= numPages; pageNum++) {
+                    const percent = Math.round((pageNum / numPages) * 90);
+                    updateProgress(percent, `Processing page ${pageNum} of ${numPages}...`);
+
+                    const page = await pdf.getPage(pageNum);
+                    const textContent = await page.getTextContent();
+                    
+                    const pageRows = parseTextContentToRows(textContent.items);
+                    if (pageRows.length > 0) {
+                        allExtractedRows = allExtractedRows.concat(pageRows);
+                    }
+                }
+
+                if (allExtractedRows.length === 0) {
+                    throw new Error('No readable text or table structure found in this PDF. It might be a scanned image.');
+                }
+
+                updateProgress(95, 'Building Excel spreadsheet...');
+
+                // Convert array of rows into XLSX Worksheet
+                const worksheet = XLSX.utils.aoa_to_sheet(allExtractedRows);
+
+                // Auto-calculate column widths
+                const colWidths = [];
+                allExtractedRows.forEach(row => {
+                    row.forEach((cell, idx) => {
+                        const len = String(cell || '').length;
+                        colWidths[idx] = Math.max(colWidths[idx] || 10, Math.min(len + 3, 50));
+                    });
+                });
+                worksheet['!cols'] = colWidths.map(w => ({ wch: w }));
+
+                const workbook = XLSX.utils.book_new();
+                XLSX.utils.book_append_sheet(workbook, worksheet, "Extracted Data");
+
+                generatedWorkbook = workbook;
+                generatedFilename = selectedFile.name.replace(/\.[^/.]+$/, "") + ".xlsx";
+
+                // Save file automatically
+                XLSX.writeFile(workbook, generatedFilename);
+
+                updateProgress(100, 'Done!');
+                setTimeout(() => {
+                    progressContainer.classList.add('hidden');
+                    successAlert.classList.remove('hidden');
+                    convertBtn.disabled = false;
+                }, 500);
+
+            } catch (err) {
+                console.error(err);
+                progressContainer.classList.add('hidden');
+                showError(err.message || 'An error occurred while parsing the PDF.');
+                convertBtn.disabled = false;
+            }
+        });
+
+        function updateProgress(percent, statusText) {
+            progressBar.style.width = `${percent}%`;
+            progressPercent.textContent = `${percent}%`;
+            progressStatus.textContent = statusText;
+        }
+
+        /**
+         * Parses raw PDF.js text items into structured table rows by sorting coordinates
+         */
+        function parseTextContentToRows(items) {
+            if (!items || items.length === 0) return [];
+
+            // Filter out empty items
+            const validItems = items.filter(item => item.str && item.str.trim().length > 0);
+            if (validItems.length === 0) return [];
+
+            // Sort items vertically (Y descending), then horizontally (X ascending)
+            // Note: In PDF.js transform matrix, transform[5] is Y position, transform[4] is X position.
+            validItems.sort((a, b) => {
+                const yDiff = b.transform[5] - a.transform[5];
+                if (Math.abs(yDiff) > 5) { // Y-tolerance threshold for line grouping
+                    return yDiff;
+                }
+                return a.transform[4] - b.transform[4];
+            });
+
+            const lines = [];
+            let currentLine = [];
+            let currentY = null;
+
+            validItems.forEach(item => {
+                const itemY = item.transform[5];
+                const itemX = item.transform[4];
+
+                if (currentY === null || Math.abs(currentY - itemY) <= 5) {
+                    if (currentY === null) currentY = itemY;
+                    currentLine.push({ x: itemX, text: item.str.trim() });
+                } else {
+                    if (currentLine.length > 0) {
+                        currentLine.sort((a, b) => a.x - b.x);
+                        lines.push(currentLine);
+                    }
+                    currentY = itemY;
+                    currentLine = [{ x: itemX, text: item.str.trim() }];
+                }
+            });
+
+            if (currentLine.length > 0) {
+                currentLine.sort((a, b) => a.x - b.x);
+                lines.push(currentLine);
+            }
+
+            // Map grouped lines into array of cell values
+            const rows = lines.map(line => {
+                const rowCells = [];
+                line.forEach(cell => {
+                    // Split text if multiple tabular spaces exist within single item
+                    const parts = cell.text.split(/\s{2,}|\t/);
+                    parts.forEach(part => {
+                        const trimmed = part.trim();
+                        if (trimmed) {
+                            // Check if value is numeric
+                            const numClean = trimmed.replace(/,/g, '');
+                            if (!isNaN(numClean) && numClean !== '' && !trimmed.includes(' ')) {
+                                rowCells.push(Number(numClean));
+                            } else {
+                                rowCells.push(trimmed);
+                            }
+                        }
+                    });
+                });
+                return rowCells;
+            }).filter(row => row.length > 0);
+
+            return rows;
+        }
+    </script>
+</body>
+</html>
